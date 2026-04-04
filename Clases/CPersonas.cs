@@ -3,6 +3,7 @@ using System.Collections.Generic;
 using System.Data;
 using System.Data.SqlClient;
 using System.Linq;
+using System.Security.Cryptography.X509Certificates;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
@@ -107,6 +108,11 @@ namespace BaseCRUD20221447.Clases
             catch (Exception ex)
             {
                 MessageBox.Show("No se logro eliminar los registros, error: " + ex.ToString);
+            }
+
+            static void dashboard()
+            {
+
             }
         }
         public static void reporte()
