@@ -109,6 +109,9 @@ namespace BaseCRUD20221447.Clases
                 MessageBox.Show("No se logro eliminar los registros, error: " + ex.ToString);
             }
         }
-        //feature login 
+        public static void reporte()
+        {
+
+        }
     }
 }
