@@ -34,9 +34,9 @@ namespace BaseCRUD20221447.Clases
         {
             conex.Close();
         }
-        public void cerrar()
+        public void login()
         {
-            String hola ="";
+            
         }
     }
 }
