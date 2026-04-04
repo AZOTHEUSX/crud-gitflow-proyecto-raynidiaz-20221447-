@@ -115,6 +115,9 @@ namespace BaseCRUD20221447.Clases
 
             }
         }
-        //feature login 
+        public static void reporte()
+        {
+
+        }
     }
 }
