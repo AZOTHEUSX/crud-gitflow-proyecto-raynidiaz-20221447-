@@ -28,6 +28,7 @@ namespace BaseCRUD20221447.Clases
                 MessageBox.Show("No se logro mostrar los registros, error: " + ex.ToString());
             }
         }
+        //Create
         public void guardarPersonas(TextBox paramCedula, TextBox paramNombre, TextBox paramApellido, TextBox paramOcupacion)
         {
             CConexion objetoConexion = new CConexion();
@@ -49,6 +50,7 @@ namespace BaseCRUD20221447.Clases
                 MessageBox.Show("No se logro mostrar los registros, error: " + ex.ToString);
             }
         }
+        //Read
         public void seleccionarPersonas(DataGridView tablaPersoas,TextBox paramCodigo, TextBox paramCedula, TextBox paramNombre, TextBox paramApellido, TextBox paramOcupacion)
         {
             try
@@ -64,6 +66,7 @@ namespace BaseCRUD20221447.Clases
                 MessageBox.Show("No se logro seleccionar los registros, error: " + ex.ToString);
             }
         }
+        //Update
         public void modificarPersonas(TextBox paramCodigo, TextBox paramCedula, TextBox paramNombre, TextBox paramApellido, TextBox paramOcupacion)
         {
             CConexion objetoConexion = new CConexion();
@@ -85,6 +88,7 @@ namespace BaseCRUD20221447.Clases
                 MessageBox.Show("No se logro modificar los registros, error: " + ex.ToString);
             }
         }
+        //Delete
         public void eliminarPersonas(TextBox paramCodigo)
         {
             CConexion objetoConexion = new CConexion();
@@ -111,5 +115,6 @@ namespace BaseCRUD20221447.Clases
 
             }
         }
+        //feature login 
     }
 }
