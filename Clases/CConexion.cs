@@ -37,6 +37,9 @@ namespace BaseCRUD20221447.Clases
         public void usuarios()
         {
 
+        public void login()
+        {
+            
         }
     }
 }
