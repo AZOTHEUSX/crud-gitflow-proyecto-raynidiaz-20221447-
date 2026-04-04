@@ -34,9 +34,12 @@ namespace BaseCRUD20221447.Clases
         {
             conex.Close();
         }
-        public void usuarios()
+        public void validacion()
         {
 
+        public void usuarios()
+        {
+          
         public void login()
         {
             
